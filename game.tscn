@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bq4nm43sr0afe"]
+
+[ext_resource type="PackedScene" uid="uid://c8skpjp155v40" path="res://ground.tscn" id="1_80nbo"]
+[ext_resource type="PackedScene" uid="uid://dabyqd327fmvh" path="res://player.tscn" id="2_e2o6t"]
+[ext_resource type="Script" uid="uid://ddtfwxfkpn87r" path="res://camera_3d.gd" id="3_feb5d"]
+
+[node name="Main" type="Node" unique_id=1189775951]
+
+[node name="Ground" parent="." unique_id=1277289241 instance=ExtResource("1_80nbo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -4, -469)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=559958512]
+transform = Transform3D(1, 0, 0, 0, 0.25881898, 0.9659258, 0, -0.9659258, 0.25881898, 0, 64, 0)
+
+[node name="Player" parent="." unique_id=194242894 instance=ExtResource("2_e2o6t")]
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=538849920]
+transform = Transform3D(1, 0, 0, 0, 0.8660254, 0.5000001, 0, -0.5000001, 0.8660254, 0, 7, 9)
+script = ExtResource("3_feb5d")
