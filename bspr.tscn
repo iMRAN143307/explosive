@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://me7vchmjfnt5"]
+
+[ext_resource type="PackedScene" uid="uid://wqiiu7076iaq" path="res://assets/bullet.glb" id="1_v7oki"]
+
+[node name="bullet" unique_id=309803789 instance=ExtResource("1_v7oki")]
+
+[node name="empty_2" parent="millimetres_z_up" parent_id_path=PackedInt32Array(763867686) index="0" unique_id=1290478798]
+transform = Transform3D(-0.089006014, -2.2204449e-14, -99.99996, 2.2204452e-14, 100, -2.2224223e-14, 99.99996, -2.2224225e-14, -0.089006014, 0, 0, 0)

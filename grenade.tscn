@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://b0c2s847w60hl"]
+
+[ext_resource type="PackedScene" uid="uid://11k1w7oa3p6" path="res://gspr.tscn" id="1_gju2f"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_gju2f"]
+radius = 0.28
+
+[node name="Grenade" type="RigidBody3D" unique_id=1099088021]
+
+[node name="Pivot" type="Node3D" parent="." unique_id=1539701641]
+
+[node name="grenade" parent="Pivot" unique_id=1744695419 instance=ExtResource("1_gju2f")]
+transform = Transform3D(5000, 0, 0, 0, 5000, 0, 0, 0, 5000, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1612311953]
+shape = SubResource("SphereShape3D_gju2f")

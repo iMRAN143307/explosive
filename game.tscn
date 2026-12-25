@@ -3,6 +3,9 @@
 [ext_resource type="PackedScene" uid="uid://c8skpjp155v40" path="res://ground.tscn" id="1_80nbo"]
 [ext_resource type="PackedScene" uid="uid://dabyqd327fmvh" path="res://player.tscn" id="2_e2o6t"]
 [ext_resource type="Script" uid="uid://ddtfwxfkpn87r" path="res://camera_3d.gd" id="3_feb5d"]
+[ext_resource type="PackedScene" uid="uid://wqiiu7076iaq" path="res://assets/bullet.glb" id="4_fc0e3"]
+[ext_resource type="PackedScene" uid="uid://b0c2s847w60hl" path="res://grenade.tscn" id="5_7jktm"]
+[ext_resource type="PackedScene" uid="uid://dbp5ly66gvil3" path="res://bullet.tscn" id="6_ryrav"]
 
 [node name="Main" type="Node" unique_id=1189775951]
 
@@ -17,3 +20,19 @@ transform = Transform3D(1, 0, 0, 0, 0.25881898, 0.9659258, 0, -0.9659258, 0.2588
 [node name="Camera3D" type="Camera3D" parent="." unique_id=538849920]
 transform = Transform3D(1, 0, 0, 0, 0.8660254, 0.5000001, 0, -0.5000001, 0.8660254, 0, 7, 9)
 script = ExtResource("3_feb5d")
+
+[node name="RWall" parent="." unique_id=870249764 instance=ExtResource("1_80nbo")]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 50, 43, -469)
+
+[node name="LWall" parent="." unique_id=1577237451 instance=ExtResource("1_80nbo")]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -50, 43, -469)
+
+[node name="REFERENCE" parent="." unique_id=309803789 instance=ExtResource("4_fc0e3")]
+transform = Transform3D(-5000, -0.0004371139, 0, 0.0004371139, -5000, 0, 0, 0, 5000, 0, 0.86886597, -300)
+
+[node name="Grenade" parent="." unique_id=1099088021 instance=ExtResource("5_7jktm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8.25, -3)
+top_level = true
+
+[node name="Bullet" parent="." unique_id=479854977 instance=ExtResource("6_ryrav")]
+top_level = true

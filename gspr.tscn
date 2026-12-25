@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://11k1w7oa3p6"]
+
+[ext_resource type="PackedScene" uid="uid://c6kdkjup6g2dw" path="res://assets/grenade.glb" id="1_gju2f"]
+
+[node name="grenade" unique_id=1744695419 instance=ExtResource("1_gju2f")]
